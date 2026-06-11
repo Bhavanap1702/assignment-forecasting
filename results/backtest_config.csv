@@ -1,0 +1,2 @@
+folds,forecast_horizon,evaluation_protocol,data_leakage
+3,8,Rolling Origin,Prevented
